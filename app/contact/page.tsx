@@ -1,0 +1,9 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { ContactForm } from "@/components/contact-form";
+import { Container } from "@/components/container";
+import { PageHero } from "@/components/page-hero";
+import { SectionHeading } from "@/components/section-heading";
+import { contactOptions, pageIntro, siteConfig } from "@/lib/data";
+export const metadata: Metadata = { title: `Contact | ${siteConfig.name}`, description: "Contact Ashir Techs to start your next website, AI, automation, or design project." };
+export default function ContactPage() { return <><PageHero eyebrow="Contact" title="Let’s build your next project" description={pageIntro.contact} /><section className="py-24"><Container className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr]"><ContactForm /><div className="space-y-8"><SectionHeading eyebrow="Contact Details" title="Reach out with your idea, timeline, or current challenge" description="Whether you need a premium business website, AI integration, design support, or process automation, Ashir Techs is ready to discuss the right direction." /><div className="grid gap-5">{contactOptions.map((item) => <Link key={item.label} href={item.href} className="rounded-[28px] border border-white/10 bg-white/5 p-6 shadow-card transition hover:border-highlight/40 hover:bg-white/[0.08]"><div className="text-sm uppercase tracking-[0.2em] text-slate-500">{item.label}</div><div className="mt-3 font-heading text-2xl font-semibold text-white">{item.value}</div></Link>)}</div><div className="rounded-[28px] border border-highlight/15 bg-highlight/10 p-6"><h3 className="font-heading text-2xl font-semibold text-white">Project-ready from the first conversation</h3><p className="mt-3 text-sm leading-7 text-slate-200">Share what you want to build, what is not working today, and what success should look like. The goal is to move quickly with the right scope and a clear plan.</p></div></div></Container></section></>; }

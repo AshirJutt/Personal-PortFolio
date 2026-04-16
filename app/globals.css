@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { color-scheme: dark; --page-bg: #050816; --page-fg: #f5f7ff; }
+[data-theme="light"] { color-scheme: light; --page-bg: #eef4ff; --page-fg: #081120; }
+html { scroll-behavior: smooth; }
+body { min-height: 100vh; }
+@layer base { body { background: var(--page-bg); color: var(--page-fg); } a, button, input, textarea, select { @apply transition duration-300; } ::selection { background: rgba(77, 163, 255, 0.35); color: #f8fbff; } }
+@layer components { .glass-panel { @apply border border-white/10 bg-white/5 backdrop-blur-xl; } }
