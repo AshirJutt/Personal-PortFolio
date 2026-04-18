@@ -18,15 +18,15 @@ const config: Config = {
         glow: "#72c3ff",
       },
       backgroundImage: {
-        "hero-radial": "radial-gradient(circle at top, rgba(77, 163, 255, 0.22), transparent 34%), radial-gradient(circle at 80% 20%, rgba(114, 195, 255, 0.18), transparent 28%), linear-gradient(180deg, rgba(5, 8, 22, 0.95), rgba(5, 8, 22, 1))",
+        "hero-radial": "radial-gradient(circle at top, rgba(77, 163, 255, 0.14), transparent 32%), linear-gradient(180deg, rgba(5, 8, 22, 0.96), rgba(5, 8, 22, 1))",
       },
       boxShadow: {
-        glow: "0 10px 40px rgba(77, 163, 255, 0.16)",
-        card: "0 18px 60px rgba(2, 6, 23, 0.45)",
+        glow: "0 8px 22px rgba(77, 163, 255, 0.12)",
+        card: "0 10px 28px rgba(2, 6, 23, 0.26)",
       },
       animation: {
         float: "float 10s ease-in-out infinite",
-        pulseSoft: "pulseSoft 6s ease-in-out infinite",
+        pulseSoft: "pulseSoft 8s ease-in-out infinite",
       },
       keyframes: {
         float: {
